@@ -1,4 +1,3 @@
-
 import streamlit as st
 import pandas as pd
 
@@ -16,7 +15,7 @@ st.subheader("Análisis del mercado tecnológico")
 st.write(
     "Plataforma de análisis de precios de componentes "
     "informáticos y su relación con indicadores económicos "
-    "de Panamá y Estados Unidos."
+    "de Panamá."
 )
 
 st.divider()
@@ -43,15 +42,8 @@ if seccion == "Inicio":
         "del mercado de componentes informáticos."
     )
 
-    col1, col2 = st.columns(2)
-
-    with col1:
-        st.info("🇵🇦 **Mercado de Panamá**")
-        st.write("Consulta y analiza precios de tiendas panameñas.")
-
-    with col2:
-        st.info("🇺🇸 **Mercado de Estados Unidos**")
-        st.write("Consulta y analiza precios del mercado estadounidense.")
+    st.info("🇵🇦 **Mercado de Panamá**")
+    st.write("Consulta y analiza precios de tiendas panameñas.")
 
     st.divider()
 
@@ -90,8 +82,8 @@ elif seccion == "Análisis de precios":
 elif seccion == "Comparación de mercados":
     st.header("Comparación de mercados")
     st.write(
-        "Aquí se compararán los precios de Panamá "
-        "y Estados Unidos."
+        "Aquí se compararán los precios entre tiendas "
+        "de Panamá."
     )
 
 # indicadores economicos
