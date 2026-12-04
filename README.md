@@ -2,7 +2,19 @@
 Repositorio del grupo syncwave
 
 # 💻 MarketTech AI
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://markettechai.streamlit.app)
+<p align="center">
+  <a href="https://markettechai.streamlit.app">
+    <img src="https://img.shields.io/badge/🚀_Abrir_MarketTech_AI-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Abrir app">
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white">
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white">
+  <img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat&logo=plotly&logoColor=white">
+  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat&logo=googlegemini&logoColor=white">
+</p>
 
 MarketTech AI es un proyecto académico desarrollado con Python que busca recopilar, organizar y analizar los precios de componentes de computadoras.
 
