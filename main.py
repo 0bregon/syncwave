@@ -9,7 +9,7 @@ st.set_page_config(
 )
 
 # encabezado
-st.title("💻 MarketTech AI")
+st.title("MarketTech AI 💻")
 st.subheader("Análisis del mercado tecnológico")
 
 st.write(
