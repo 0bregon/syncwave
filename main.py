@@ -1,5 +1,4 @@
 import streamlit as st
-import pandas as pd
 
 # configuracion de la pagina
 st.set_page_config(
@@ -8,96 +7,18 @@ st.set_page_config(
     layout="wide"
 )
 
-# encabezado
-st.title("MarketTech AI 💻")
-st.subheader("Análisis del mercado tecnológico")
+# navegacion: cada seccion esta en su propio archivo dentro de pages/
+navegacion = st.navigation([
+    st.Page("pages/inicio.py", title="Inicio", icon="🏠", default=True),
+    st.Page("pages/datos_mercado.py", title="Datos del mercado", icon="🗂️"),
+    st.Page("pages/analisis_precios.py", title="Análisis de precios", icon="📊"),
+    st.Page("pages/indicadores_economicos.py", title="Indicadores económicos", icon="📈"),
+    st.Page("pages/interpretacion_ia.py", title="Interpretación con IA", icon="🤖"),
+])
 
-st.write(
-    "Plataforma de análisis de precios de componentes "
-    "informáticos y su relación con indicadores económicos "
-    "de Panamá."
+st.sidebar.caption(
+    "Fuentes: Pricify (CC BY 4.0) y Banco Mundial. "
+    "Interpretación: Google Gemini."
 )
 
-st.divider()
-
-# navegacion
-seccion = st.sidebar.selectbox(
-    "Navegación",
-    [
-        "Inicio",
-        "Datos del mercado",
-        "Análisis de precios",
-        "Comparación de mercados",
-        "Indicadores económicos",
-        "Interpretación con IA"
-    ]
-)
-
-# pagina de inicio
-if seccion == "Inicio":
-    st.header("Bienvenido a MarketTech AI")
-
-    st.write(
-        "Explora información sobre el comportamiento "
-        "del mercado de componentes informáticos."
-    )
-
-    st.info("🇵🇦 **Mercado de Panamá**")
-    st.write("Consulta y analiza precios de tiendas panameñas.")
-
-    st.divider()
-
-    st.subheader("Categorías de componentes")
-
-    categorias = ["CPU", "GPU", "RAM", "SSD"]
-
-    columnas = st.columns(4)
-
-    for columna, categoria in zip(columnas, categorias):
-        with columna:
-            st.metric(label=categoria, value="Pendiente")
-
-    st.caption(
-        "Los indicadores se mostrarán cuando se conecten "
-        "los conjuntos de datos."
-    )
-
-# datos del mercado
-elif seccion == "Datos del mercado":
-    st.header("Datos del mercado")
-    st.write(
-        "Aquí se consultarán los registros de precios "
-        "de componentes informáticos."
-    )
-
-# analisis de precios
-elif seccion == "Análisis de precios":
-    st.header("Análisis de precios")
-    st.write(
-        "Aquí se presentarán estadísticas y visualizaciones "
-        "del comportamiento de los precios."
-    )
-
-# comparacion de mercados
-elif seccion == "Comparación de mercados":
-    st.header("Comparación de mercados")
-    st.write(
-        "Aquí se compararán los precios entre tiendas "
-        "de Panamá."
-    )
-
-# indicadores economicos
-elif seccion == "Indicadores económicos":
-    st.header("Indicadores económicos")
-    st.write(
-        "Aquí se analizarán indicadores económicos "
-        "y su relación con los precios tecnológicos."
-    )
-
-# interpretacion con ia
-elif seccion == "Interpretación con IA":
-    st.header("Interpretación con inteligencia artificial")
-    st.write(
-        "Aquí se integrará Gemini para interpretar "
-        "los resultados obtenidos mediante el análisis de datos."
-    )
+navegacion.run()
